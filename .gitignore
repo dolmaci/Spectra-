@@ -1,0 +1,47 @@
+# Build outputs
+spectra/build/
+*.class
+
+# Deliverables (tracks dist/ folder but not the large binaries inside)
+dist/*.jar
+dist/Spectra/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Dependencies
+lib/
+*.zip
+*.gz
+
+# Environment
+.env
+*.env.local
+
+# JRE runtime (too large for git)
+runtime/
+
+# Spectra outputs
+out/
+export/
+reports/
